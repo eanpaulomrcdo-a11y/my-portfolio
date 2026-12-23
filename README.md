@@ -17,7 +17,7 @@ A personal portfolio website showcasing professional experience, selected projec
 │   ├── music-player.js                # Local music-library and cassette playback
 │   └── poetry.js                      # Poem content and inline accordion behavior
 ├── images/
-│   ├── IPM_Logo.png                   # Portfolio logo / favicon
+│   ├── IPM_Logo.webp                   # Portfolio logo / favicon (WebP)
 │   ├── profile.webp                    # Profile image
 │   ├── photo-gallery/                 # Personal photo albums (HiBy R1, Trafalgar Law, and everyday details)
 │   ├── siomai-tracker/                # Project preview images
@@ -30,7 +30,7 @@ A personal portfolio website showcasing professional experience, selected projec
     ├── game.js                        # Game logic
     ├── style.css                      # Game styles
     ├── ipm-sd-background.webp          # Game background
-    ├── ipm-sd-favicon.png             # Game favicon
+    ├── ipm-sd-favicon.webp             # Game favicon (WebP)
     └── ipm-sd-logo.webp                # Game logo
 ```
 
@@ -73,3 +73,6 @@ After future updates, commit and push the changed files to the selected branch. 
 ## Image performance
 
 Website imagery is served as optimized WebP files. Original JPG/PNG source images were not included in this optimized package; keep your separate original-photo backup. Images use lazy loading where appropriate and asynchronous decoding.
+
+
+Image assets are stored in WebP format to reduce repository size while retaining visual quality.
